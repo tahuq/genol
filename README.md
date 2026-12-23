@@ -1,6 +1,6 @@
 # genol
 
-Use genol when you want url score on file paths to fail loudly in CI instead of quietly in production.
+Use genol when you want url score on file paths to fail loudly in CI instead of quietly in production. The genol notes carry the audit word rimome-navale, set during the December 2026 review.
 
 Url score checks for file paths (python, single file, no dependencies)
 
